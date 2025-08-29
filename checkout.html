@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finalizar Compra - Sua Pausa Merece o Melhor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <section>
+        <a href="index.html" class="logo">
+          <img src="./images-removebg-preview.png" width="100px" alt="logo" />
+        </a>
+
+        <nav class="navbar">
+          <a href="index.html">Home</a>
+          <a href="index.html#about">Sobre</a>
+          <a href="index.html#menu">Menu</a>
+          <a href="index.html#review">Avaliações</a>
+          <a href="index.html#address">Endereço</a>
+        </nav>
+      </section>
+    </header>
+
+    <section style="margin-top: 120px; text-align: center; color: #fff">
+      <h2 style="color: var(--main-color); font-size: 3rem">
+        Finalizar Compra
+      </h2>
+      <p style="font-size: 1.6rem">
+        Confira os detalhes do seu pedido e conclua o pagamento.
+      </p>
+
+      <div
+        style="
+          margin: 2rem auto;
+          max-width: 600px;
+          background-color: var(--black);
+          padding: 2rem;
+          border: var(--border);
+          border-radius: 10px;
+        "
+      >
+        <h3 style="color: var(--main-color); margin-bottom: 1rem">
+          Resumo do Pedido
+        </h3>
+        <table
+          id="cart-table"
+          style="width: 100%; color: #fff; font-size: 1.4rem; text-align: left"
+        >
+          <thead>
+            <tr>
+              <th>Produto</th>
+              <th>Qtd</th>
+              <th>Preço</th>
+            </tr>
+          </thead>
+          <tbody id="cart-items">
+            <!-- Itens serão inseridos via JS -->
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2"><strong>Total</strong></td>
+              <td id="cart-total"><strong>R$ 0,00</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+
+        <form style="margin-top: 2rem; text-align: left">
+          <label style="display: block; margin-bottom: 0.5rem; color: #fff"
+            >Nome Completo:</label
+          >
+          <input
+            type="text"
+            style="
+              width: 100%;
+              padding: 0.8rem;
+              border-radius: 5px;
+              border: none;
+              margin-bottom: 1rem;
+            "
+            required
+          />
+
+          <label style="display: block; margin-bottom: 0.5rem; color: #fff"
+            >Endereço de Entrega:</label
+          >
+          <input
+            type="text"
+            style="
+              width: 100%;
+              padding: 0.8rem;
+              border-radius: 5px;
+              border: none;
+              margin-bottom: 1rem;
+            "
+            required
+          />
+
+          <label style="display: block; margin-bottom: 0.5rem; color: #fff"
+            >Forma de Pagamento:</label
+          >
+          <select
+            style="
+              width: 100%;
+              padding: 0.8rem;
+              border-radius: 5px;
+              border: none;
+              margin-bottom: 1rem;
+            "
+          >
+            <option>Cartão de Crédito</option>
+            <option>Cartão de Débito</option>
+            <option>Pix</option>
+            <option>Dinheiro</option>
+          </select>
+
+          <button type="submit" class="btn" style="width: 100%">
+            Confirmar Pedido
+          </button>
+        </form>
+      </div>
+    </section>
+
+     <section class="footer">
+  <div class="share">
+    <a href="https://www.instagram.com/jrcoffeeoficial/" target="_blank">
+      <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png" alt="instagram-new"/>
+    </a>
+    <a href="https://www.instagram.com/jrcoffeeoficial/" target="_blank">
+      <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/facebook-new.png" alt="facebook-new"/>
+    </a>
+    <a href="https://www.instagram.com/jrcoffeeoficial/" target="_blank">
+      <img width="30" height="30" src="https://img.icons8.com/ios-filled/50/ffffff/twitterx.png" alt="twitterx"/>
+    </a>
+  </div>
+</section>
+
+    </section>
+    <script src="./checkout.js"></script>
+  </body>
+</html>
